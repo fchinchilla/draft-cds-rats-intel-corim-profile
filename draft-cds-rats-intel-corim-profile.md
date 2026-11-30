@@ -126,6 +126,12 @@ informative:
       org: Intel Corporation
     date: August 2023
     target: https://download.01.org/intel-sgx/latest/dcap-latest/linux/docs/Intel_SGX_ECDSA_QuoteLibReference_DCAP_API.pdf
+  TCG.CoEV:
+    -: coev
+    title: CDDL Definition of Concise Evidence
+    author:
+      org: Trusted Computing Group (TCG)
+    target: https://github.com/TrustedComputingGroup/dice-coev/
 
 entity:
   SELF: "RFCthis"
